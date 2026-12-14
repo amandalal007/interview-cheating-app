@@ -4,5 +4,3 @@ __pycache__/
 *.pyo
 config.ini
 *.log
-# uncomment if models/silero_vad.jit is >50MB:
-# models/*.jit
